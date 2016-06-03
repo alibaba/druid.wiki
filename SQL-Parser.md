@@ -16,9 +16,9 @@ druid还缺省支持sql-92标准的语法，所以也部分支持其他数据库
 
 # 性能
 Druid的SQL Parser是手工编写，性能是antlr、javacc之类工具生成的数倍甚至10倍以上。
-
-      SELECT ID, NAME, AGE FROM USER WHERE ID = ?
-
+```sql
+SELECT ID, NAME, AGE FROM USER WHERE ID = ?
+```
 这样的SQL，druid parser处理大约是5us，也就是每秒中可以处理20万次。
 
 * 测试代码看这里： https://github.com/alibaba/druid/blob/master/src/test/java/com/alibaba/druid/benckmark/sql/MySqlPerfTest.java
