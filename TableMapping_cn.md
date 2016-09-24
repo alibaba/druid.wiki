@@ -1,7 +1,7 @@
 在druid-1.2.17版本中，新增加一个功能TableMapping，用于修改SQL中的表名。
 
 # 接口定义
-```
+```java
 package com.alibaba.druid.sql;
 
 public class SQLUtils {
@@ -15,7 +15,7 @@ public class SQLUtils {
 * 返回值 映射修改后的SQL
 
 # 使用示例
-```
+```java
 import com.alibaba.druid.sql.SQLUtils;
 
 Map<String, String> mapping = Collections.singletonMap("user", "user_01");
