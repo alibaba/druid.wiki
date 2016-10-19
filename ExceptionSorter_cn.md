@@ -6,7 +6,7 @@
 # Druid内置哪些ExceptionSorter
 
 dbType      | ExceptionSorter Implementation                             | description
-------------|------------------------------------------------------------|-------------
+------------|------------------------------------------------------------|-------------------------------------
 DB2         | com.alibaba.druid.pool.vendor.DB2ExceptionSorter           |
 Informix    | com.alibaba.druid.pool.vendor.InformixExceptionSorter      |
 SQL Server  | com.alibaba.druid.pool.vendor.MSSQLValidConnectionChecker  |
