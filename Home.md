@@ -8,7 +8,7 @@ English | [中文](https://github.com/alibaba/druid/wiki/%E9%A6%96%E9%A1%B5)
     <dependency>
          <groupId>com.alibaba</groupId>
          <artifactId>druid</artifactId>
-         <version>1.0.27</version>
+         <version>1.0.28</version>
     </dependency>
 
 # FAQ
