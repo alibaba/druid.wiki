@@ -1,7 +1,8 @@
 ```java
+String dbType = JdbcConstants.ORACLE; // JdbcConstants.MYSQL/JdbcConstants.SQL_SERVER
+
 String sql = "select a.id, b.name from table1 a inner join table2 b on a.id = b.id";
 
-String dbType = JdbcConstants.ORACLE;
 SQLStatementParser parser = SQLParserUtils.createSQLStatementParser(sql, dbType);
 SQLStatement stmt = parser.parseStatementList().get(0);
 
