@@ -1,10 +1,10 @@
 ## 1.0.9
-###BugFix
+### BugFix
 * 修复mysql #注释解析错误；
 * 恢复1.0.8版本中被修改的wallconfig配置项的拼写错误，保持与之前版本一致。
 
 
-###Improvement
+### Improvement
 * 连接池支持在不同的线程申请连接和关闭连接。
 * sqlwall union误报改进：
     * union查询字段为列名的，不拦截；
@@ -20,7 +20,7 @@
     
 
 ## 1.0.8
-###BudgFix
+### BudgFix
 * 修复create table 语句中字段定义unsigned zerofill解析错误；#598
 * 修复外键约束解析错误；#598
 * 修复oracle hint语法解析错误；#585
