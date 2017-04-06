@@ -323,7 +323,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 </table>
 
-## WallFiler配置说明
+## WallFilter配置说明
 <table>
 <tr>
 <td>配置项</td><td>缺省值</td><td>描述</td>
