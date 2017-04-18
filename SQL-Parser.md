@@ -33,7 +33,7 @@ Druid SQL Parser分三个模块：
 parser是将输入文本转换为ast（抽象语法树），parser有包括两个部分，Parser和Lexer，其中Lexer实现词法分析，Parser实现语法分析。
 
 ## AST
-AST是Abstract Syntax Tree的缩写，也就是抽象语法树。AST是parser输出的结果。
+AST是Abstract Syntax Tree的缩写，也就是抽象语法树。AST是parser输出的结果。下面是获得抽象语法树的一个例子：
 ```java
 final String dbType = JdbcConstants.MYSQL;
 String sql = "select * from t";
