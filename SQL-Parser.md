@@ -34,6 +34,11 @@ parser是将输入文本转换为ast（抽象语法树），parser有包括两�
 
 ## AST
 AST是Abstract Syntax Tree的缩写，也就是抽象语法树。AST是parser输出的结果。
+```java
+final String dbType = JdbcConstants.MYSQL;
+String sql = "select * from t";
+List<SQLStatement> stmtList = SQLUtils.parseStatements(sql, dbType);
+```
 
 ## Visitor
 Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个接口，有缺省什么都没做的实现VistorAdapter。
