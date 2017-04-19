@@ -32,7 +32,7 @@
 * sqlwall漏报改进：
   修复操作符||导致的永真漏报：如select * from t where id=1 || 1=1； #613 
 
-# 1.0.7
+# 1.0.7 
 ### BugFix
 * 修复order by view解析错误；#589
 * 支持oracle connect_by_root语法；#587
