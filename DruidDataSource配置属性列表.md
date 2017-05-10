@@ -14,7 +14,7 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 | maxWait ||获取连接时最大等待时间，单位毫秒。配置了maxWait之后，缺省启用公平锁，并发效率会有所下降，如果需要可以通过配置useUnfairLock属性为true使用非公平锁。|
 | poolPreparedStatements | false |是否缓存preparedStatement，也就是PSCache。PSCache对支持游标的数据库性能提升巨大，比如说oracle。在mysql下建议关闭。|
 | maxPoolPreparedStatementPerConnectionSize |-1|要启用PSCache，必须配置大于0，当大于0时，poolPreparedStatements自动触发修改为true。在Druid中，不会存在Oracle下PSCache占用内存过多的问题，可以把这个数值配置大一些，比如说100|
-| validationQuery ||用来检测连接是否有效的sql，要求是一个查询语句，常用select 'x'。如果validationQuery为null，testOnBorrow、testOnReturn、testWhileIdle都不会其作用。|
+| validationQuery ||用来检测连接是否有效的sql，要求是一个查询语句，常用select 'x'。如果validationQuery为null，testOnBorrow、testOnReturn、testWhileIdle都不会起作用。|
 | validationQueryTimeout ||单位：秒，检测连接是否有效的超时时间。底层调用jdbc Statement对象的void setQueryTimeout(int seconds)方法|
 | testOnBorrow | true |申请连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能。|
 | testOnReturn | false |归还连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能。|
