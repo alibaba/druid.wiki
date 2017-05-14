@@ -283,6 +283,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>limitZeroAllow</td><td>false</td><td>是否允许limit 0这样的语句</td>
 </tr>
+<tr>
+<td>selectLimit</td><td>-1</td><td>配置最大返回行数，如果select语句没有指定最大返回行数，会自动修改selct添加返回限制</td>
+</tr>
 </table>
 
 ## 禁用对象检测配置
@@ -307,9 +310,6 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 <tr>
 <td>readOnlyTables</td><td>空</td><td>指定的表只读，不能够在SELECT INTO、DELETE、UPDATE、INSERT、MERGE中作为"被修改表"出现<</td>
-</tr>
-<tr>
-<td>selectLimit</td><td>-1</td><td>配置最大返回行数，如果select语句没有指定最大返回行数，会自动修改selct添加返回限制</td>
 </tr>
 </table>
 
