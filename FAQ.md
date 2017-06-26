@@ -95,3 +95,6 @@ DBA does not want to directly write the password in the config file, Druid provi
 Druid is an open source project, hosted on github.com, you can "pull request". see here : https://github.com/alibaba/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
 # 23. Welcome discuss and improvement !
 (Welcome to join QQ Group: 240619787 for discuss and study Druid)
+
+# 24. How to integrate the Druid connection pool and monitoring in Spring Boot project?
+Use Druid Spring Boot Starter，Documentation：https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter
