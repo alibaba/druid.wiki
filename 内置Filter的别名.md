@@ -10,4 +10,5 @@
 <tr><td>log4j2</td><td>com.alibaba.druid.filter.logging.Log4j2Filter</td></tr>
 <tr><td>slf4j</td><td>com.alibaba.druid.filter.logging.Slf4jLogFilter</td></tr>
 <tr><td>commonlogging</td><td>com.alibaba.druid.filter.logging.CommonsLogFilter</td></tr>
+<tr><td>wall</td><td>com.alibaba.druid.wall.WallFilter</td></tr>
 </table>
