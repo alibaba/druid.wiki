@@ -102,7 +102,7 @@ Usage Druid Spring Boot Starter，Documentation：https://github.com/alibaba/dru
 # 25. How to add custom WallConfig, Filter in the Spring Boot ?
 
 
-1. add configuration properties
+1. Add configuration properties
 ```
 ...
 spring.datasource.druid.wall.config.multiStatementAllow=false
