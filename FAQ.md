@@ -103,6 +103,7 @@ Usage Druid Spring Boot Starter，Documentation：https://github.com/alibaba/dru
 
 
 1. add configuration properties
+```
 ...
 spring.datasource.druid.wall.config.multiStatementAllow=false
 spring.datasource.druid.wall.config.truncateAllow=true
