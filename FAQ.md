@@ -108,7 +108,7 @@ spring.datasource.druid.wall.config.multiStatementAllow=false
 spring.datasource.druid.wall.config.truncateAllow=true
 ... other
 ```
-2. Use Druid Spring Boot Starter  ```DruidDataSourceBuilder```
+2. Usage [Druid Spring Boot Starter](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)  ```DruidDataSourceBuilder```, as follows.
 ```java
 @Bean
 @ConfigurationProperties("spring.datasource.druid.wall.config")
