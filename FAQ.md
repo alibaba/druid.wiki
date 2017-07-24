@@ -101,38 +101,4 @@ Usage Druid Spring Boot Starter，Documentation：https://github.com/alibaba/dru
 
 # 25. How to add custom WallConfig, Filter in the Spring Boot ?
 
-
-1. Add configuration properties
-```
-...
-spring.datasource.druid.wall.config.multiStatementAllow=false
-spring.datasource.druid.wall.config.truncateAllow=true
-... 
-```
-2. Usage [Druid Spring Boot Starter](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)  ```DruidDataSourceBuilder```, as follows.
-```java
-@Bean
-@ConfigurationProperties("spring.datasource.druid.wall.config")
-public WallConfig wallConfig(){
-    return new WallConfig();
-}
-
-@Bean
-public WallFilter wallFilter(){
-    WallFilter filter = new WallFilter();
-    filter.setConfig(wallConfig());
-    filter.setDbType("mysql");
-    return filter;
-}
-
-@Bean
-public DataSource dataSource(Environment env){
-    DruidDataSource dataSource = DruidDataSourceBuilder
-            .create()
-            .build(env,"spring.datasource.druid.");
-    List<Filter> filters = new ArrayList<>();
-    filters.add(wallFilter());
-    dataSource.setProxyFilters(filters);
-    return dataSource;
-}
-```
+https://github.com/alibaba/druid/blob/master/druid-spring-boot-starter/README_EN.md#how-to-configuration--filter
