@@ -19,7 +19,7 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 | testOnBorrow | true |申请连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能。|
 | testOnReturn | false |归还连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能。|
 | testWhileIdle | false |建议配置为true，不影响性能，并且保证安全性。申请连接的时候检测，如果空闲时间大于timeBetweenEvictionRunsMillis，执行validationQuery检测连接是否有效。|
-| keepAlive | false | 连接池中的minIdle数量以内的连接，空闲时间超过minEvictableIdleTimeMillis，则会执行keepAlive操作。（1.0.28之后）|
+| keepAlive | false<br/>（1.0.28） | 连接池中的minIdle数量以内的连接，空闲时间超过minEvictableIdleTimeMillis，则会执行keepAlive操作。|
 | timeBetweenEvictionRunsMillis |1分钟（1.0.14）|有两个含义：<br />1) Destroy线程会检测连接的间隔时间，如果连接空闲时间大于等于minEvictableIdleTimeMillis则关闭物理连接。<br />2) testWhileIdle的判断依据，详细看testWhileIdle属性的说明|
 | numTestsPerEvictionRun |30分钟（1.0.14）|不再使用，一个DruidDataSource只支持一个EvictionRun|
 | minEvictableIdleTimeMillis ||连接保持空闲而不被驱逐的最长时间|
