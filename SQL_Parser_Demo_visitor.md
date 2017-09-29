@@ -1,8 +1,25 @@
 # 实现自己的Visitor
+## Oracle版本
 ```java
 public static class ExportTableAliasVisitor extends OracleASTVisitorAdapter {
     private Map<String, SQLTableSource> aliasMap = new HashMap<String, SQLTableSource>();
     public boolean visit(OracleSelectTableReference x) {
+        String alias = x.getAlias();
+        aliasMap.put(alias, x);
+        return true;
+    }
+
+    public Map<String, SQLTableSource> getAliasMap() {
+        return aliasMap;
+    }
+}
+```
+
+## MySql版本
+```java
+public static class ExportTableAliasVisitor extends MySqlASTVisitorAdapter {
+    private Map<String, SQLTableSource> aliasMap = new HashMap<String, SQLTableSource>();
+    public boolean visit(SQLExprTableSource x) {
         String alias = x.getAlias();
         aliasMap.put(alias, x);
         return true;
