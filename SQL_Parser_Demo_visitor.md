@@ -31,6 +31,23 @@ public static class ExportTableAliasVisitor extends MySqlASTVisitorAdapter {
 }
 ```
 
+
+## POSTGRESQL版本
+```java
+public static class ExportTableAliasVisitor extends PGASTVisitorAdapter {
+    private Map<String, SQLTableSource> aliasMap = new HashMap<String, SQLTableSource>();
+    public boolean visit(SQLExprTableSource x) {
+        String alias = x.getAlias();
+        aliasMap.put(alias, x);
+        return true;
+    }
+
+    public Map<String, SQLTableSource> getAliasMap() {
+        return aliasMap;
+    }
+}
+```
+
 # 使用Visitor
 ```java
 finnal String dbType = JdbcConstants.ORACLE; // MYSQL或者POSTGRESQL
