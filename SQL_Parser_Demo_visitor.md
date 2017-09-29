@@ -1,6 +1,6 @@
 # 实现自己的Visitor
 ```java
-public static class MyOracleVisitor extends OracleASTVisitorAdapter {
+public static class ExportTableAliasVisitor extends OracleASTVisitorAdapter {
     private Map<String, SQLTableSource> aliasMap = new HashMap<String, SQLTableSource>();
     public boolean visit(OracleSelectTableReference x) {
         String alias = x.getAlias();
@@ -19,7 +19,7 @@ public static class MyOracleVisitor extends OracleASTVisitorAdapter {
 String sql = "select * from mytable a where a.id = 3";
 List<SQLStatement> stmtList = SQLUtils.parseStatements(sql, JdbcConstants.ORACLE);
 
-MyOracleVisitor visitor = new MyOracleVisitor();
+ExportTableAliasVisitor visitor = new ExportTableAliasVisitor();
 for (SQLStatement stmt : stmtList) {
     stmt.accept(visitor);
 }
