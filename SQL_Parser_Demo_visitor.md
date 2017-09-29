@@ -33,8 +33,9 @@ public static class ExportTableAliasVisitor extends MySqlASTVisitorAdapter {
 
 # 使用Visitor
 ```java
+finnal String dbType = JdbcConstants.ORACLE; // MYSQL或者POSTGRESQL
 String sql = "select * from mytable a where a.id = 3";
-List<SQLStatement> stmtList = SQLUtils.parseStatements(sql, JdbcConstants.ORACLE);
+List<SQLStatement> stmtList = SQLUtils.parseStatements(sql, dbType);
 
 ExportTableAliasVisitor visitor = new ExportTableAliasVisitor();
 for (SQLStatement stmt : stmtList) {
