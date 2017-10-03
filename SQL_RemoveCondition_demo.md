@@ -43,7 +43,7 @@ assertEquals("DELETE FROM t\n" +
         "WHERE id = 3", stmt.toString());
 ```
 
-3. UPDATE Statemennt
+# 3. UPDATE Statemennt
 ```java
 final String dbType = JdbcConstants.MYSQL; // ORACLE or POSTGRESQL or SQL_SERVER or HIVE or ODPS
 
