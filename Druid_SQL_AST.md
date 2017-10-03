@@ -178,3 +178,6 @@ List<SQLStatement> statementList = SQLUtils.parseStatements(sql, dbType);
 String dbType = JdbcConstants.MYSQL;
 SQLExpr expr = SQLUtils.toSQLExpr("id=3", dbType);
 ```
+
+## 4. 如何遍历AST节点
+所有的AST节点都支持Visitor模式，需要自定义遍历逻辑，可以实现相应的ASTVisitorAdapter派生类，比如 https://github.com/alibaba/druid/wiki/SQL_Parser_Demo_visitor
