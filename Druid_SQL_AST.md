@@ -18,7 +18,7 @@ public interface SQLStatement {}
 import com.alibaba.druid.util.JdbcConstants;
 
 String dbType = JdbcConstants.MYSQL;
-List<SQLStatement> statementList = SQLUtils.parseStatements(sql, JdbcConstants.MYSQL);
+List<SQLStatement> statementList = SQLUtils.parseStatements(sql, dbType);
 ```
 
 ## 3.2 通过SQLUtils产生SQLExpr
