@@ -13,7 +13,7 @@ public interface SQLStatement {}
 
 # 3. 怎样产生AST
 
-## 3.1 通过SQLUtils产生List<SQLStatement>
+## 3.1 通过SQLUtils产生List&lt;SQLStatement&gt;
 ```java
 import com.alibaba.druid.util.JdbcConstants;
 
