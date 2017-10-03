@@ -52,7 +52,7 @@ Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个
 
 我们可以实现不同的Visitor来满足不同的需求，Druid内置提供了如下Visitor: 
 * OutputVisitor用来把AST输出为字符串
-* WallVisitor来分析SQL语意来防御SQL注入攻击
+* [WallVisitor](https://github.com/alibaba/druid/wiki/%E7%AE%80%E4%BB%8B_WallFilter) 来分析SQL语意来防御SQL注入攻击
 * ParameterizedOutputVisitor用来合并未参数化的SQL进行统计
 * [EvalVisitor](https://github.com/alibaba/druid/wiki/EvalVisitor) 用来对SQL表达式求值
 * ExportParameterVisitor用来提取SQL中的变量参数
