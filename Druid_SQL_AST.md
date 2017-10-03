@@ -6,9 +6,9 @@ AST是abstract syntax tree的缩写，也就是抽象语法树。和所有的Par
 ```java
 package com.alibaba.druid.sql.ast;
 
-public interface SQLObject {}
-public interface SQLExpr extends SQLObject {}
-public interface SQLStatement {}
+interface SQLObject {}
+interface SQLExpr extends SQLObject {}
+interface SQLStatement extends SQLObject {}
 ```
 
 ## 2.1 常用的SQLStatemment
@@ -16,10 +16,15 @@ public interface SQLStatement {}
 ```java
 package com.alibaba.druid.sql.ast.statement;
 
-public class SQLSelectStatement implements SQLStatement {}
-public class SQLUpdateStatement implements SQLStatement {}
-public class SQLDeleteStatement implements SQLStatement {}
-public class SQLInsertStatement implements SQLStatement {}
+class SQLSelectStatement implements SQLStatement {}
+class SQLUpdateStatement implements SQLStatement {}
+class SQLDeleteStatement implements SQLStatement {}
+class SQLInsertStatement implements SQLStatement {}
+```
+
+
+## 2.2 常用的SQLExpr有哪些
+```java
 ```
 
 # 3. 怎样产生AST
