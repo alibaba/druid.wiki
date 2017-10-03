@@ -19,24 +19,45 @@ class SQLSelectQueryBlock extends SQLObject {}
 ```java
 package com.alibaba.druid.sql.ast.expr;
 
-// 比如 ID = 3 这里的ID是一个SQLIdentifierExpr
+// 例如 ID = 3 这里的ID是一个SQLIdentifierExpr
 class SQLIdentifierExpr implements SQLExpr {
     String name;
 } 
 
-// A.ID = 3 这里的A.ID是一个SQLPropertyExpr
+// 例如 A.ID = 3 这里的A.ID是一个SQLPropertyExpr
 class SQLPropertyExpr implements SQLExpr {
     SQLExpr owner;
     String name;
 } 
 
-// 比如 ID = 3 这是一个SQLBinaryOpExpr
+// 例如 ID = 3 这是一个SQLBinaryOpExpr
 // left是ID (SQLIdentifierExpr)
 // right是3 (SQLIntegerExpr)
 class SQLBinaryOpExpr implements SQLExpr {
     SQLExpr left;
     SQLExpr right;
     SQLBinaryOperator operator;
+}
+
+// 例如 select * from where id = ?，这里的?是一个SQLVariantRefExpr，name是'?'
+class SQLVariantRefExpr extends SQLExprImpl { 
+    String name;
+}
+
+// 例如 ID = 3 这里的3是一个SQLIntegerExpr
+public class SQLIntegerExpr extends SQLNumericLiteralExpr implements SQLValuableExpr { 
+    Number number;
+
+    // 所有实现了SQLValuableExpr接口的SQLExpr都可以直接调用这个方法求值
+    @Override
+    public Object getValue() {
+        return this.number;
+    }
+}
+
+// 例如 NAME = 'jobs' 这里的'jobs'是一个SQLCharExpr
+public class SQLCharExpr extends SQLTextLiteralExpr implements SQLValuableExpr{
+    String text;
 }
 ```
 
