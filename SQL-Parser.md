@@ -12,6 +12,7 @@ Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目�
 | oracle | 支持大部分 | 支持大部分 |
 | sql server | 支持常用的 | 支持常用的ddl |
 | db2 | 支持常用的 | 支持常用的ddl |
+| hive | 支持常用的 | 支持常用的ddl |
 
 druid还缺省支持sql-92标准的语法，所以也部分支持其他数据库的sql语法。
 
