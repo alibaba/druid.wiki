@@ -56,7 +56,7 @@ Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个
 * ParameterizedOutputVisitor用来合并未参数化的SQL进行统计
 * [EvalVisitor](https://github.com/alibaba/druid/wiki/EvalVisitor) 用来对SQL表达式求值
 * ExportParameterVisitor用来提取SQL中的变量参数
-* SchemaStatVisitor用来统计SQL中使用的表、字段、过滤条件、排序表达式、分组表达式
+* [SchemaStatVisitor](https://github.com/alibaba/druid/wiki/SchemaStatVisitor) 用来统计SQL中使用的表、字段、过滤条件、排序表达式、分组表达式
 
 ## 4.4 自定义Visitor
 每种方言的Visitor都有一个缺省的VisitorAdapter，使得编写自定义的Visitor更方便。
