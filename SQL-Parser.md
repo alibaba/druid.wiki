@@ -47,6 +47,8 @@ String sql = "select * from t";
 List<SQLStatement> stmtList = SQLUtils.parseStatements(sql, dbType);
 ```
 
+* Druid SQL AST介绍 https://github.com/alibaba/druid/wiki/Druid_SQL_AST
+
 ## 4.3 Visitor
 Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个接口，有缺省什么都没做的实现VistorAdapter。
 
