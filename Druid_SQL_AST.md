@@ -70,10 +70,17 @@ class SQLTableSourceImpl extends SQLObjectImpl implements SQLTableSource {
     String alias;
 }
 
-// select * from emp where i = 3，这里的emp是一个SQLExprTableSource
+// select * from emp where i = 3，这里的from emp是一个SQLExprTableSource
 // 其中expr是一个name=emp的SQLIdentifierExpr
 class SQLExprTableSource extends SQLTableSourceImpl {
     SQLExpr expr;
+}
+
+class SQLJoinTableSource extends SQLTableSourceImpl {
+    SQLTableSource left;
+    SQLTableSource right;
+    JoinType joinType; // INNER_JOIN/CROSS_JOIN/LEFT_OUTER_JOIN/RIGHT_OUTER_JOIN/...
+    SQLExpr condition;
 }
 ```
 
