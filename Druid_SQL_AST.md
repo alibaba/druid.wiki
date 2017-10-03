@@ -90,6 +90,27 @@ class SQLJoinTableSource extends SQLTableSourceImpl {
 SQLSubqueryTableSource extends SQLTableSourceImpl {
     SQLSelect select;
 }
+
+/* 
+例如
+WITH RECURSIVE ancestors AS (
+    SELECT *
+    FROM org
+    UNION
+    SELECT f.*
+    FROM org f, ancestors a
+    WHERE f.id = a.parent_id
+)
+SELECT *
+FROM ancestors;
+
+这里的ancestors AS (...) 是一个SQLWithSubqueryClause.Entry
+*/
+class SQLWithSubqueryClause {
+    static class Entry extends SQLTableSourceImpl { 
+         SQLSelect subQuery;
+    }
+}
 ```
 
 
