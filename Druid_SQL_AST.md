@@ -16,10 +16,10 @@ public interface SQLStatement {}
 ```java
 package com.alibaba.druid.sql.ast.statement;
 
-public class SQLSelectStatement {}
-public class SQLUpdateStatement {}
-public class SQLDeleteStatement {}
-public class SQLInsertStatement {}
+public class SQLSelectStatement implements SQLStatement {}
+public class SQLUpdateStatement implements SQLStatement {}
+public class SQLDeleteStatement implements SQLStatement {}
+public class SQLInsertStatement implements SQLStatement {}
 ```
 
 # 3. 怎样产生AST
