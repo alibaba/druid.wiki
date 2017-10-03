@@ -12,15 +12,6 @@ Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目�
 <tr><td>db2</td><td>支持常用的</td><td>支持常用的ddl</td></tr>
 </table>
 
-数据库 |	DML  | DDL
-______|______|_________
-odps | 完全支持 | 完全支持
-mysql | 完全支持 | 完全支持
-postgresql | 完全支持 | 完全支持
-oracle | 大部分 | 支持大部分
-sql server | 支持常用的 | 支持常用的ddl
-db2 | 支持常用的 | 支持常用的ddl
-
 druid还缺省支持sql-92标准的语法，所以也部分支持其他数据库的sql语法。
 
 # 2. 性能
