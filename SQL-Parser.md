@@ -16,7 +16,7 @@ Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目�
 druid还缺省支持sql-92标准的语法，所以也部分支持其他数据库的sql语法。
 
 # 3. 性能
-Druid的SQL Parser是手工编写，非常关注性能，目标就是在生产环境运行时使用的SQL Parser，性能比antlr、javacc之类工具生成的Parser快10倍甚至100倍以上。
+Druid的SQL Parser是手工编写，性能非常好，目标就是在生产环境运行时使用的SQL Parser，性能比antlr、javacc之类工具生成的Parser快10倍甚至100倍以上。
 
 ```sql
 SELECT ID, NAME, AGE FROM USER WHERE ID = ?
