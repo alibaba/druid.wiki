@@ -135,7 +135,7 @@ class SQLWithSubqueryClause {
 }
 ```
 
-## 2.4 SQLSelect & SQLSelectQuery
+## 2.4. SQLSelect & SQLSelectQuery
 SQLSelectStatement包含一个SQLSelect，SQLSelect包含一个SQLSelectQuery，都是组成的关系。SQLSelectQuery有主要的两个派生类，分别是SQLSelectQueryBlock和SQLUnionQuery。
 
 ```java
@@ -165,7 +165,7 @@ class SQLUnionQuery implements SQLSelectQuery {
 
 # 3. 怎样产生AST
 
-## 3.1 通过SQLUtils产生List&lt;SQLStatement&gt;
+## 3.1. 通过SQLUtils产生List&lt;SQLStatement&gt;
 ```java
 import com.alibaba.druid.util.JdbcConstants;
 
@@ -173,14 +173,14 @@ String dbType = JdbcConstants.MYSQL;
 List<SQLStatement> statementList = SQLUtils.parseStatements(sql, dbType);
 ```
 
-## 3.2 通过SQLUtils产生SQLExpr
+## 3.2. 通过SQLUtils产生SQLExpr
 ```java
 String dbType = JdbcConstants.MYSQL;
 SQLExpr expr = SQLUtils.toSQLExpr("id=3", dbType);
 ```
 
 # 4. 怎样打印AST节点
-## 4.1通过SQLUtils工具类打印节点
+## 4.1. 通过SQLUtils工具类打印节点
 ```java
 package com.alibaba.druid.sql;
 
