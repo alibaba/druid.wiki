@@ -65,6 +65,7 @@ class SQLInsertStatement implements SQLStatement {
 ```
 
 ## 2.3. SQLTableSource
+常见的SQLTableSource包括SQLExprTableSource、SQLJoinTableSource、SQLSubqueryTableSource、SQLWithSubqueryClause.Entry
 ```java
 class SQLTableSourceImpl extends SQLObjectImpl implements SQLTableSource { 
     String alias;
