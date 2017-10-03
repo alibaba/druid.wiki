@@ -20,10 +20,15 @@ class SQLSelectQueryBlock extends SQLObject {}
 package com.alibaba.druid.sql.ast.expr;
 
 // 比如 ID = 3 这里的ID是一个SQLIdentifierExpr
-class SQLIdentifierExpr implements SQLExpr {} 
+class SQLIdentifierExpr implements SQLExpr {
+    String name;
+} 
 
 // A.ID = 3 这里的A.ID是一个SQLPropertyExpr
-class SQLPropertyExpr implements SQLExpr {} 
+class SQLPropertyExpr implements SQLExpr {
+    SQLExpr owner;
+    String name;
+} 
 
 // 比如 ID = 3 这是一个SQLBinaryOpExpr
 // left是ID (SQLIdentifierExpr)
@@ -56,6 +61,19 @@ class SQLInsertStatement implements SQLStatement {
     SQLExprTableSource tableSource;
     List<SQLExpr> columns;
     SQLSelect query;
+}
+```
+
+## 2.3 SQLTableSource
+```java
+class SQLTableSourceImpl extends SQLObjectImpl implements SQLTableSource { 
+    String alias;
+}
+
+// select * from emp where i = 3，这里的emp是一个SQLExprTableSource
+// 其中expr是一个name=emp的SQLIdentifierExpr
+class SQLExprTableSource extends SQLTableSourceImpl {
+    SQLExpr expr;
 }
 ```
 
