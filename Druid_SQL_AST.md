@@ -114,8 +114,15 @@ class SQLWithSubqueryClause {
 }
 ```
 
-## 2.4
+## 2.4 SQLSelect & SQLSelectQuery
+SQLSelectStatement包含一个SQLSelect，SQLSelect包含一个SQLSelectQuery，都是组成的关系。SQLSelectQuery有主要的两个派生类，分别是SQLSelectQueryBlock和SQLUnionQuery。
+
 ```java
+class SQLSelect extends SQLObjectImpl { 
+    SQLWithSubqueryClause withSubQuery;
+    SQLSelectQuery query;
+}
+
 interface SQLSelectQuery extends SQLObject {}
 
 class SQLSelectQueryBlock implements SQLSelectQuery {
