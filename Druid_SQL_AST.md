@@ -25,6 +25,20 @@ class SQLInsertStatement implements SQLStatement {}
 
 ## 2.2 常用的SQLExpr有哪些
 ```java
+package com.alibaba.druid.sql.ast.expr;
+
+// 比如 ID = 3 这里的ID是一个SQLIdentifierExpr
+class SQLIdentifierExpr implements SQLExpr {} 
+
+// A.ID = 3 这里的A.ID是一个SQLPropertyExpr
+class SQLPropertyExpr implements SQLExpr {} 
+
+// 比如 ID = 3 这是一个SQLBinaryOpExpr，left是ID (SQLIdentifierExpr)，right是3 (SQLIntegerExpr)
+class SQLBinaryOpExpr implements SQLExpr {
+    SQLExpr left;
+    SQLExpr right;
+    SQLBinaryOperator operator;
+}
 ```
 
 # 3. 怎样产生AST
