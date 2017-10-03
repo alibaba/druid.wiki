@@ -21,8 +21,11 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
 
      <property name="poolPreparedStatements" value="true" />
      <property name="maxOpenPreparedStatements" value="20" />
+
+     <property name="asyncInit" value="true" />
  </bean>
 ```
 
 * 在上面的配置中，通常你需要配置url、username、password，maxActive这三项。
 * Druid会自动跟url识别驱动类名，如果连接的数据库非常见数据库，配置属性driverClassName
+* asyncInit是1.1.4中新增加的配置，如果有initialSize数量较多时，打开会加快应用启动时间
