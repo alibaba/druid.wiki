@@ -17,10 +17,9 @@ public interface SQLStatement {}
 package com.alibaba.druid.sql.ast.statement;
 
 public class SQLSelectStatement {}
+public class SQLUpdateStatement {}
 public class SQLDeleteStatement {}
 public class SQLInsertStatement {}
-public class SQLUpdateStatement {}
-
 ```
 
 # 3. 怎样产生AST
