@@ -72,3 +72,7 @@ https://github.com/alibaba/druid/wiki/SQL_Parser_Demo_visitor
 
 ## 4.5 方言
 SQL-92、SQL-99等都是标准SQL，mysql/oracle/pg/sqlserver/odps等都是方言，也就是dialect。parser/ast/visitor都需要针对不同的方言进行特别处理。
+
+# SchemaRepository
+Druid SQL Parser内置了一个SchemaRepository，在内存中缓存SQL Schema信息，用于SQL语义解析中的ColumnResolve等操作。
+https://github.com/alibaba/druid/wiki/SQL_Schema_Repository
