@@ -4,6 +4,12 @@ SQL Parser是Druid的一个重要组成部分，Druid内置使用SQL Parser来�
 ## 1.1 和Antlr生成Parser的区别
 和Antlr生成的SQL有很大不同的是，Druid SQL Parser性能非常好，可以用于生产环境直接对SQL进行分析处理。
 
+## 1.2 Druid SQL Parser的使用场景
+* MySql SQL全量统计
+* Hive/ODPS SQL执行安全审计
+* 分库分表SQL解析引擎
+* 数据库引擎的SQL Parser
+
 # 2. 各种语法支持
 Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目前对各种数据库的支持如下：
 
