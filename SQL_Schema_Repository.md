@@ -34,6 +34,7 @@ String sql = "CREATE TABLE `test1` (\n" +
         "  KEY `k_c` (`c_tinyint`,`c_int`),\n" +
         "  KEY `k_d` (`c_char`,`c_bigint`)\n" +
         ") ENGINE=InnoDB AUTO_INCREMENT=1769503 DEFAULT CHARSET=utf8mb4 COMMENT='10000000'";
+
 repository.console(sql);
 
 // 在如下的代码中可以知道repository中已经存在表test1
@@ -61,7 +62,8 @@ assertEquals("+--------------+---------------+------+-----+---------------------
         "| c_text       | text          | YES  |     | NULL                |                             |\n" +
         "| c_mediumtext | mediumtext    | YES  |     | NULL                |                             |\n" +
         "| c_longblob   | longblob      | YES  |     | NULL                |                             |\n" +
-        "+--------------+---------------+------+-----+---------------------+-----------------------------+\n", repository.console("show columns from test1"));
+        "+--------------+---------------+------+-----+---------------------+-----------------------------+\n", 
+repository.console("show columns from test1"));
 
 // 执行alter语句，修改repository中内容
 repository.console("alter table test1 drop column c_decimal;");
@@ -86,6 +88,7 @@ assertEquals("+--------------+--------------+------+-----+---------------------+
         "| c_text       | text         | YES  |     | NULL                |                             |\n" +
         "| c_mediumtext | mediumtext   | YES  |     | NULL                |                             |\n" +
         "| c_longblob   | longblob     | YES  |     | NULL                |                             |\n" +
-        "+--------------+--------------+------+-----+---------------------+-----------------------------+\n", repository.console("show columns from test1"));
+        "+--------------+--------------+------+-----+---------------------+-----------------------------+\n", 
+repository.console("show columns from test1"));
 
 ```
