@@ -199,3 +199,4 @@ public class SQLUtils {
 # 6. 相关阅读
 * https://github.com/alibaba/druid/wiki/SQL-Parser
 * https://github.com/alibaba/druid/wiki/SQL_Schema_Repository
+* https://github.com/alibaba/druid/wiki/SQL_RemoveCondition_demo
