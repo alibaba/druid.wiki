@@ -19,13 +19,16 @@ class SQLSelectQueryBlock extends SQLObject {}
 ```java
 package com.alibaba.druid.sql.ast.expr;
 
+// SQLName是一种的SQLExpr的Expr，包括SQLIdentifierExpr、SQLPropertyExpr等
+public interface SQLName extends SQLExpr {}
+
 // 例如 ID = 3 这里的ID是一个SQLIdentifierExpr
-class SQLIdentifierExpr implements SQLExpr {
+class SQLIdentifierExpr implements SQLExpr, SQLName {
     String name;
 } 
 
 // 例如 A.ID = 3 这里的A.ID是一个SQLPropertyExpr
-class SQLPropertyExpr implements SQLExpr {
+class SQLPropertyExpr implements SQLExpr, SQLName {
     SQLExpr owner;
     String name;
 } 
