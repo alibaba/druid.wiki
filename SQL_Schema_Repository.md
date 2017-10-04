@@ -5,7 +5,9 @@ Druid SQL Parser内置了一个SchemaRepository，在内存中缓存SQL Schema�
 ```java
 import com.alibaba.druid.sql.repository.SchemaRepository;
 
-SchemaRepository repository = new SchemaRepository(JdbcConstants.MYSQL);
+// SchemaRepository是和数据库类型相关的，构造时需要传入dbType
+final String dbType = JdbcConstants.MYSQL;
+SchemaRepository repository = new SchemaRepository(dbType);
 
 repository.console("use sc00;");
 
