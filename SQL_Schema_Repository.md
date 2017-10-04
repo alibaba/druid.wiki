@@ -93,7 +93,7 @@ repository.console("show columns from test1"));
 
 ```
 
-3. Column Resolve
+# 3. Column Resolve
 ```java
 final String dbType = JdbcConstants.MYSQL;
 
