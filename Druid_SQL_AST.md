@@ -195,3 +195,7 @@ public class SQLUtils {
 
 # 5. 如何自定义遍历AST节点
 所有的AST节点都支持Visitor模式，需要自定义遍历逻辑，可以实现相应的ASTVisitorAdapter派生类，比如 https://github.com/alibaba/druid/wiki/SQL_Parser_Demo_visitor
+
+# 6. 相关阅读
+* https://github.com/alibaba/druid/wiki/SQL-Parser
+* https://github.com/alibaba/druid/wiki/SQL_Schema_Repository
