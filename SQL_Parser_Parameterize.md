@@ -9,7 +9,17 @@ select * from t where id = 2
 select * from t where id = ?
 ```
 
-# 2. 参数化
+# 2. SQL参数化
+## 2.1 SQL参数化API
+```java
+package com.alibaba.druid.sql.visitor;
+
+public class ParameterizedOutputVisitorUtils {
+    public static String parameterize(String sql, String dbType);
+}
+```
+
+## 2.2 SQL参数化DEMO
 ```java
 import com.alibaba.druid.sql.visitor.ParameterizedOutputVisitorUtils;
 
