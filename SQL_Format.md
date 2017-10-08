@@ -1,4 +1,4 @@
-Druid SQL Parser提供了格式化代码的工具类。
+Druid SQL Parser提供了格式化代码的工具类。这个是基于语义分析做的SQL格式化功能，比其他的SQL格式化做的更智能，效果更好。
 
 # 格式化的工具类API
 ```java
