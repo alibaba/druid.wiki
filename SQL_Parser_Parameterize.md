@@ -33,7 +33,7 @@ assertEquals("SELECT *\n" +
 ```
 
 ## 3. 获取具体参数化后的常量值
-```
+```java
 final String dbType = JdbcConstants.MYSQL;
 
 List<Object> outParameters = new ArrayList<Object>();
