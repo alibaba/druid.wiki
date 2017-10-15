@@ -15,7 +15,7 @@ Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目�
 
 | 数据库  | DML | DDL |
 | ------------- | ------------- | ------------- |
-| odps | 完全支持 | 完全支持 |
+| [odps](https://www.aliyun.com/product/odps) | 完全支持 | 完全支持 |
 | mysql | 完全支持 | 完全支持 |
 | postgresql | 完全支持 | 完全支持 |
 | oracle | 支持大部分 | 支持大部分 |
