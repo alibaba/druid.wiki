@@ -6,7 +6,7 @@ SQL Parser是Druid的一个重要组成部分，Druid内置使用SQL Parser来�
 
 ## 1.2. Druid SQL Parser的使用场景
 * MySql SQL全量统计
-* Hive/ODPS SQL执行安全审计
+* Hive/[ODPS](https://www.aliyun.com/product/odps) SQL执行安全审计
 * 分库分表SQL解析引擎
 * 数据库引擎的SQL Parser
 
