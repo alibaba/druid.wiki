@@ -36,7 +36,9 @@ assertEquals("SELECT *\n" +
 ```java
 final String dbType = JdbcConstants.MYSQL;
 
+// 参数化SQL是输出的参数保存在这个List中
 List<Object> outParameters = new ArrayList<Object>();
+
 String sql = "select * from t where id = 101 and age = 102 or name = 'wenshao'";
 String psql = ParameterizedOutputVisitorUtils.parameterize(sql, dbType, outParameters);
 assertEquals("SELECT *\n" +
