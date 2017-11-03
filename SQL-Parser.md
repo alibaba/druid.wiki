@@ -78,5 +78,5 @@ SQL-92、SQL-99等都是标准SQL，mysql/oracle/pg/sqlserver/odps等都是方�
 Druid SQL Parser内置了一个SchemaRepository，在内存中缓存SQL Schema信息，用于SQL语义解析中的ColumnResolve等操作。
 https://github.com/alibaba/druid/wiki/SQL_Schema_Repository
 
-# 6. 高级应用SQL翻译
+# 6. SQL翻译
 可以基于Druid SQL Parser之上构造Oracle SQL到其他数据的SQL翻译。比如Aliyun提供的Oracle到MySql的[SQL翻译功能](https://rainbow-expert.aliyun.com/sqltransform.htm)，就是基于Druid基础上实现的。https://rainbow-expert.aliyun.com/sqltransform.htm
