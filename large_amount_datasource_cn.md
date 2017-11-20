@@ -3,3 +3,17 @@
 
 # 2. 相关配置
 DruidDataSource提供了createScheduler和destroyScheduler这两个配置，用于多个DruidDataSource公用创建连接池和销毁连接池。
+
+```java
+ScheduledExecutorService createScheduler = ...;
+ScheduledExecutorService destroyScheduler = ...;
+
+DruidDataSource ds0 = ...;
+DruidDataSource ds1 = ...;
+
+ds0.setCreateScheduler(createScheduler);
+ds1.setCreateScheduler(createScheduler);
+
+ds0.setDestroyScheduler(destroyScheduler);
+ds1.setDestroyScheduler(destroyScheduler);
+```
