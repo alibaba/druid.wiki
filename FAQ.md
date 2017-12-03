@@ -18,7 +18,7 @@ http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 Druid is an open source project which is hosted on Github, source code repository: https://github.com/alibaba/druid
 
 # 4. Maven config
-since 0.1.18, druid has been deployed to the maven central repository. Add the dependency to the pom.xml, such as:
+Since 0.1.18, druid has been deployed to the maven central repository. Add the dependency to the pom.xml as below
 
 		<dependency>
 			<groupId>com.alibaba</groupId>
@@ -27,10 +27,10 @@ since 0.1.18, druid has been deployed to the maven central repository. Add the d
 		</dependency>
 
 # 5. How to use Druid's monitoring feature?
-Druid monitoring feature is implemented by filter-chain. To turn it on, config StatFilter, example: https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
+Druid monitoring feature is implemented through filter-chain. To turn it on, config StatFilter, example: https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
 
 # 6. How to use Druid buit-in monitoring page
-built-in monitoring page is a Servlet, configuration see here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatViewServlet%E9%85%8D%E7%BD%AE
+The built-in monitoring page is a Servlet. To configure: https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatViewServlet%E9%85%8D%E7%BD%AE
 
 # 7. How to configure Web and Spring related monitoring？
 * Web related monitoring config <br/>
