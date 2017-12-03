@@ -14,10 +14,10 @@ Alibaba open source repository: http://code.alibabatech.com/mvn/releases/com/ali
 * snapshot versions<br/>
 http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 
-# 3. how to get the source code
+# 3. How to get the source code
 Druid is an open source project which is hosted on Github, source code repository: https://github.com/alibaba/druid
 
-# 4. maven config
+# 4. Maven config
 since 0.1.18, druid has been deployed to the maven central repository. Add the dependency to the pom.xml, such as:
 
 		<dependency>
@@ -26,19 +26,19 @@ since 0.1.18, druid has been deployed to the maven central repository. Add the d
 			<version>${druid-version}</version>
 		</dependency>
 
-# 5. how to use Druid's monitoring feature?
+# 5. How to use Druid's monitoring feature?
 Druid monitoring feature is implemented by filter-chain. To turn it on, config StatFilter, example: https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
 
-# 6. how to use Druid buit-in monitoring page
+# 6. How to use Druid buit-in monitoring page
 built-in monitoring page is a Servlet, configuration see here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatViewServlet%E9%85%8D%E7%BD%AE
 
-# 7. how to configure Web and Spring related monitoring？
+# 7. How to configure Web and Spring related monitoring？
 * Web related monitoring config <br/>
 https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_%E9%85%8D%E7%BD%AEWebStatFilter
 * Spring related monitoring config <br/>
 https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_Druid%E5%92%8CSpring%E5%85%B3%E8%81%94%E7%9B%91%E6%8E%A7%E9%85%8D%E7%BD%AE
 
-# 8. how to configure the defense against SQL injection attacks
+# 8. How to configure against SQL injection attacks
 Druid provides WallFilter, it is based on the SQL semantic analysis to defense SQL injection attacks, reference : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE-wallfilter
 
 # 9. DruidDataSource reference configuration
@@ -49,27 +49,27 @@ https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_DruidDataSource%E5%8F%8
 # 10. I would like to log SQL execution trace, how to config?
 Druid provides Log4jFilter/CommonsLogFilter/Slf4jFilter, see here :  https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_LogFilter
 
-# 11. my program may be have connection leaks, how to do?
-Druid offers a variety of means to monitoring connection leaks, see here : https://github.com/alibaba/druid/wiki/%E8%BF%9E%E6%8E%A5%E6%B3%84%E6%BC%8F%E7%9B%91%E6%B5%8B
+# 11. In the case of connection leaks, what to do?
+Druid offers a variety of means to monitor connection leaks, see here : https://github.com/alibaba/druid/wiki/%E8%BF%9E%E6%8E%A5%E6%B3%84%E6%BC%8F%E7%9B%91%E6%B5%8B
 
 # 12. Solve the problem of excessive memory footprint Oracle PSCache
 Connect to an Oracle database, other connection pool will exist the problem of excessive memory usage, Druid is the only connection pool to solve this problem. see here : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6951277
 
-# 13. Druid and other connection pool comparison?
+# 13. Comparing Druid and other connection pools?
 * A variety of connection pool against : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6951797
 
-# 14. what to pay attention to migration from other connection pool?
+# 14. What to pay attention to when migrating from other connection pools?
 * comparison of various connection pool parameters:
 http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6947005
 * migration from DBCP : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6950500
 
 # 15. Similar Jboss DataSource ExceptionSorter in Druid
-ExceptionSorter is one of the outstanding features of JBoss DataSource, Druid has the same funtion of ExceptionSorter, but do not have to manually configure it take effect automatically. see here : http://code.alibabatech.com/wiki/display/Druid/ExceptionSorter
+ExceptionSorter is one of the outstanding features of JBoss DataSource, Druid has the same function of ExceptionSorter. However it does not need to be configured manually. see here : http://code.alibabatech.com/wiki/display/Druid/ExceptionSorter
 
-# 16. why maxIdle properties is useless?
+# 16. Why does maxIdle property have no effect?
 the maxIdle property for Druid compatible with DBCP, maxIdle is a confusing concept. the connection pool should only maxPoolSize and minPoolSize，druid retain only maxActive and minIdle, respectively the equivalent maxPoolSize and minPoolSize.
 
-# 17. To use DruidDataSource in JNDI?
+# 17. How to use DruidDataSource in JNDI?
 DruidDataSource support JNDI, see here : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=2916633 <br/>
 the concrete implementation of the class is this : com.alibaba.druid.pool.DruidDataSourceFactory, you can read the code to deep understanding.
 
@@ -88,11 +88,12 @@ see here : http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 # 20. Some SQL execution is very slow, and I hope that a log record, how to do?
 In StatFilter slow SQL execution logging configuration, see here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
 
-# 21. I want to encrypt the database password, how to do?
+# 21. How to encrypt the database password?
 DBA does not want to directly write the password in the config file, Druid provide the features that encrypted database password. see here : https://github.com/alibaba/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter
 
 # 22. How to participate in the development of Druid?
-Druid is an open source project, hosted on github.com, you can "pull request". see here : https://github.com/alibaba/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
+Druid is an open source project hosted on github.com, you can "pull request". see here : https://github.com/alibaba/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
+
 # 23. Welcome discuss and improvement !
 (Welcome to join QQ Group: 240619787 for discuss and study Druid)
 
