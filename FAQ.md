@@ -1,9 +1,9 @@
 English | [中文](https://github.com/alibaba/druid/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
-Welcome everyone to use Druid, FAQ answers here, we want to help.
+FAQ
 
 # 1. What is Druid?
-Druid is the best database connection pool in JAVA. Druid provides powerful monitoring and extended functionality.
+Druid is one the best database connection pools written in JAVA. Druid provides powerful monitoring functionalities and more.
 
 # 2. Where to download?
 * released version download：<br/>
@@ -11,14 +11,14 @@ github downloads : https://github.com/alibaba/druid/downloads <br/>
 maven central repository: http://central.maven.org/maven2/com/alibaba/druid/ <br/>
 Alibaba open source repository: http://code.alibabatech.com/mvn/releases/com/alibaba/druid/ <br/>
 
-* snapshots versions<br/>
+* snapshot versions<br/>
 http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 
 # 3. how to get the source code
-Driud is an open source project, hosting on github, source code repository: https://github.com/alibaba/druid
+Druid is an open source project which is hosted on Github, source code repository: https://github.com/alibaba/druid
 
 # 4. maven config
-since 0.1.18, druid deploy to maven central repository, so you only need to add the dependency to the pom.xml, such as:
+since 0.1.18, druid has been deployed to the maven central repository. Add the dependency to the pom.xml, such as:
 
 		<dependency>
 			<groupId>com.alibaba</groupId>
@@ -27,7 +27,7 @@ since 0.1.18, druid deploy to maven central repository, so you only need to add 
 		</dependency>
 
 # 5. how to use Druid's monitoring feature?
-Druid monitoring feature is implementation by filter-chain, if you want turn on, config StatFilter, look here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
+Druid monitoring feature is implemented by filter-chain. To turn it on, config StatFilter, example: https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
 
 # 6. how to use Druid buit-in monitoring page
 built-in monitoring page is a Servlet, configuration see here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatViewServlet%E9%85%8D%E7%BD%AE
@@ -39,14 +39,14 @@ https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_%E9%85%8D%E7%BD%AEWebSt
 https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_Druid%E5%92%8CSpring%E5%85%B3%E8%81%94%E7%9B%91%E6%8E%A7%E9%85%8D%E7%BD%AE
 
 # 8. how to configure the defense against SQL injection attacks
-Druid provides WallFilter, it is based on the SQL semantic analysis to defense SQL injection attacks, see here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE-wallfilter
+Druid provides WallFilter, it is based on the SQL semantic analysis to defense SQL injection attacks, reference : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE-wallfilter
 
 # 9. DruidDataSource reference configuration
-different needs of different business scenarios, you can use our reference configuration, but it recommended that you carefully read the documentation to understand clearly do custom configuration.
+different needs of different business scenarios, you can use our reference configuration, but it is recommended that you carefully read the documentation to understand clearly do custom configuration.
 
 https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_DruidDataSource%E5%8F%82%E8%80%83%E9%85%8D%E7%BD%AE
 
-# 10. I would like to logging SQL execution, how to config?
+# 10. I would like to log SQL execution trace, how to config?
 Druid provides Log4jFilter/CommonsLogFilter/Slf4jFilter, see here :  https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_LogFilter
 
 # 11. my program may be have connection leaks, how to do?
@@ -73,12 +73,12 @@ the maxIdle property for Druid compatible with DBCP, maxIdle is a confusing conc
 DruidDataSource support JNDI, see here : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=2916633 <br/>
 the concrete implementation of the class is this : com.alibaba.druid.pool.DruidDataSourceFactory, you can read the code to deep understanding.
 
-# 18. my application has been used DBCP, is dead code written, how to replacement for Druid?
-Druid provides a completely smooth migration DBCP way.
+# 18. How to replace DBCP with Druid?  
+It is very easy to migrate from DBCP to Druid. 
 * 1) download file : http://repo1.maven.org/maven2/com/alibaba/druid/druid-wrapper/0.2.8/druid-wrapper-0.2.8.jar <br/>
 * 2) add druid-xxx.jar and druid-wrapper-x.x.x-jar to library <br/>
 * 3) remove dbcp-xxx.jar and commons-pool.jar form WEB-INF/lib/ <br/>
-* 4) according to need add configuration, such as JVM startup parameters "-Ddruid.filters=stat", dynamic config druid filters<br/>
+* 4) Optional parameters, such as JVM startup parameters "-Ddruid.filters=stat", dynamic config druid filters<br/>
 
 In this usage, making Druid can be used in existing applications such as sonar, sonar is web application written in ruby, write dead DBCP, only through this method to replace.
 
