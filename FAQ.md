@@ -5,7 +5,7 @@ FAQ
 # 1. What is Druid?
 Druid is one the best database connection pools written in JAVA. Druid provides powerful monitoring functionalities and more.
 
-# 2. Where to download?
+# 2. Where is source code?
 * released version download：<br/>
 github downloads : https://github.com/alibaba/druid/downloads <br/>
 maven central repository: http://central.maven.org/maven2/com/alibaba/druid/ <br/>
@@ -55,7 +55,7 @@ Druid offers a variety of means to monitor connection leaks, see here : https://
 # 12. Solve the problem of excessive memory footprint Oracle PSCache
 Connect to an Oracle database, other connection pool will exist the problem of excessive memory usage, Druid is the only connection pool to solve this problem. see here : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6951277
 
-# 13. Comparing Druid and other connection pools?
+# 13. Druid and other connection pools comparision?
 * A variety of connection pool against : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6951797
 
 # 14. What to consider when migrating from other connection pools?
