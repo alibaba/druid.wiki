@@ -58,12 +58,12 @@ Connect to an Oracle database, other connection pool will exist the problem of e
 # 13. Comparing Druid and other connection pools?
 * A variety of connection pool against : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6951797
 
-# 14. What to pay attention to when migrating from other connection pools?
+# 14. What to consider when migrating from other connection pools?
 * comparison of various connection pool parameters:
 http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6947005
 * migration from DBCP : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=6950500
 
-# 15. Similar Jboss DataSource ExceptionSorter in Druid
+# 15. Druid equivalent of Jboss DataSource ExceptionSorter
 ExceptionSorter is one of the outstanding features of JBoss DataSource, Druid has the same function of ExceptionSorter. However it does not need to be configured manually. see here : http://code.alibabatech.com/wiki/display/Druid/ExceptionSorter
 
 # 16. Why does maxIdle property have no effect?
@@ -82,19 +82,19 @@ It is very easy to migrate from DBCP to Druid.
 
 In this usage, making Druid can be used in existing applications such as sonar, sonar is web application written in ruby, write dead DBCP, only through this method to replace.
 
-# 19. I'd like try a version of snapshots, how to do?
+# 19. How to try a snapshot version?
 see here : http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 
-# 20. Some SQL execution is very slow, and I hope that a log record, how to do?
+# 20. How to log records for debugging a slow SQL execution?
 In StatFilter slow SQL execution logging configuration, see here : https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
 
 # 21. How to encrypt the database password?
 DBA does not want to directly write the password in the config file, Druid provide the features that encrypted database password. see here : https://github.com/alibaba/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter
 
-# 22. How to participate in the development of Druid?
+# 22. How to contribute to Druid development?
 Druid is an open source project hosted on github.com, you can "pull request". see here : https://github.com/alibaba/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
 
-# 23. Welcome discuss and improvement !
+# 23. Questions and suggestions are welcome!
 (Welcome to join QQ Group: 240619787 for discuss and study Druid)
 
 # 24. How to integrate the Druid connection pool and monitoring in Spring Boot project?
