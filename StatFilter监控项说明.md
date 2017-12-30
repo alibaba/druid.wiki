@@ -2,7 +2,7 @@
 
 |    |     Name          |  Type | Description
 -----|-------------------|-------|-------------------------|
-|1   |ID                 | LONG  |递增产生，每个进程从0开始递增 |
+|1   |ID                 | LONG  |递增产生，每进程从0开始 |
 |2   |DataSource         | STRING |
 |3   |SQL                | STRING |
 |4   |ExecuteCount       | LONG  |
