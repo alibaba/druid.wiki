@@ -44,4 +44,4 @@
 |  |40  | ReaderOpenCount | LONG  | getReader次数
 |  |41  | HASH | LONG  | fnv_64(sql)
 
-
+其中*表示重要指标
