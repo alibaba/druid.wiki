@@ -1,4 +1,4 @@
-1. 先看这篇文章，如果生成加密后的密码及秘钥：https://github.com/alibaba/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter
+1. 先看这篇文章，如何生成加密后的密码及秘钥：https://github.com/alibaba/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter
 2. 配置
 ```
 spring.datasource.url=jdbc:mysql://localhost:3306/test
