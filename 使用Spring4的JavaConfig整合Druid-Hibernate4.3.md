@@ -133,6 +133,6 @@ timeBetweenEvictionRunsMillis=60000
 
 filters=stat
 #proxyFilters
-###Druid：：作者建议：：在上面的配置中，通常你需要配置url、username、password，maxActive这三项。
+###Druid：：作者建议：：在上面的配置中，通常你需要配置url、username、password，maxActive这四项。
 #####################################################################################
 </pre>
