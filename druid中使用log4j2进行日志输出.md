@@ -31,7 +31,7 @@
 
 
 
-#### 2. log4j2.xml文件中的日志配置
+#### 2. log4j2.xml文件中的日志配置(完整，可直接拷贝使用)
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -150,7 +150,7 @@
 
 
 
-#### 3. 配置application.xml
+#### 3. 配置application.properties
 
 ```
 # 配置日志输出
