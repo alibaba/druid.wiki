@@ -27,3 +27,6 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 | exceptionSorter |根据dbType自动识别|当数据库抛出一些不可恢复的异常时，抛弃连接|
 | filters ||属性类型是字符串，通过别名的方式配置扩展插件，常用的插件有：<br />监控统计用的filter:stat<br />日志用的filter:log4j<br />防御sql注入的filter:wall|
 |proxyFilters||类型是List<com.alibaba.druid.filter.Filter>，如果同时配置了filters和proxyFilters，是组合关系，并非替换关系|
+
+# 如果表格无法完全展示，请查看图片：
+![](http://p7fcrq2e4.bkt.clouddn.com/20180510-110232L.jpg)
