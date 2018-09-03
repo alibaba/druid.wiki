@@ -38,3 +38,4 @@
 * 如果用Oracle，则把poolPreparedStatements配置为true，mysql可以配置为false。分库分表较多的数据库，建议配置为false。
 * removeabandoned不建议在生产环境中打开
 * 如果用SQL Server，建议追加配置 <property name="validationQueryTimeout" value="10" />
+* 如果使用阿里云[AnalyticDB](https://www.alibabacloud.com/zh/product/analytic-db) 或者[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics)，配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)
