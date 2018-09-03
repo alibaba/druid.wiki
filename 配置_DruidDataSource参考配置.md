@@ -78,7 +78,7 @@
  </bean>
 ```
 
-3. 连接阿里云Data Lake Analytics参考配置
+# 3. 连接阿里云Data Lake Analytics参考配置
 使用Druid连接池连接阿里云[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)
 
 ```xml
