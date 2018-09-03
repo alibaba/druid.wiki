@@ -36,7 +36,7 @@
 ```
 通常来说，只需要修改initialSize、minIdle、maxActive。
 
-## 注意事项
+## 1.1 注意事项
 * 如果用Oracle，则把poolPreparedStatements配置为true，mysql可以配置为false。分库分表较多的数据库，建议配置为false。
 * removeabandoned不建议在生产环境中打开
 * 如果用SQL Server，建议追加配置 <property name="validationQueryTimeout" value="10" />
@@ -77,6 +77,8 @@
      <property name="filters" value="stat" /> 
  </bean>
 ```
+## 2.1 注意事项
+* validationQuery是show status like '%Service_Status%'
 
 # 3. 连接阿里云Data Lake Analytics参考配置
 使用Druid连接池连接阿里云[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)
