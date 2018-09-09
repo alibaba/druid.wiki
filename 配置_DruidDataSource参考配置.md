@@ -79,6 +79,7 @@
 ```
 ## 2.1 注意事项
 * validationQuery是show status like '%Service_Status%'
+* 连接AnalyticDB使用1.0.27之后的版本，比如最新版[1.1.10](https://github.com/alibaba/druid/releases/tag/1.1.10)
 
 # 3. 连接阿里云Data Lake Analytics参考配置
 使用Druid连接池连接阿里云[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)
@@ -116,3 +117,6 @@
      <property name="filters" value="stat" /> 
  </bean>
 ```
+
+## 3.1 注意事项
+* 连接Data Lake Analytics使用1.0.27之后的版本，比如最新版[1.1.10](https://github.com/alibaba/druid/releases/tag/1.1.10)
