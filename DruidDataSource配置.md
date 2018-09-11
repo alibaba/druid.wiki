@@ -62,6 +62,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="testOnReturn" value="false" />
   
      <property name="keepAlive" value="true" />
+     <property name="phyTimeoutMillis" value="1200000" />
   
      <!-- 配置监控统计拦截的filters -->
      <property name="filters" value="stat" /> 
@@ -101,6 +102,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="testOnReturn" value="false" />
   
      <property name="keepAlive" value="true" />
+     <property name="phyTimeoutMillis" value="1200000" />
   
      <!-- 配置监控统计拦截的filters -->
      <property name="filters" value="stat" /> 
