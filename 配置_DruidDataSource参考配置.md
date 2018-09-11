@@ -112,6 +112,7 @@
      <property name="testOnReturn" value="false" />
   
      <property name="keepAlive" value="true" />
+     <property name="phyTimeoutMillis" value="300000" />
   
      <!-- 配置监控统计拦截的filters -->
      <property name="filters" value="stat" /> 
