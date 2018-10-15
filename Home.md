@@ -8,10 +8,10 @@ English | [中文](https://github.com/alibaba/druid/wiki/%E9%A6%96%E9%A1%B5)
     <dependency>
          <groupId>com.alibaba</groupId>
          <artifactId>druid</artifactId>
-         <version>1.1.10</version>
+         <version>1.1.12</version>
     </dependency>
 # Gradle
 
-    compile group: 'com.alibaba', name: 'druid', version: '1.1.10'
+    compile group: 'com.alibaba', name: 'druid', version: '1.1.12'
 # FAQ
 https://github.com/alibaba/druid/wiki/FAQ
