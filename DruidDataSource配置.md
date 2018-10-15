@@ -82,9 +82,9 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="password" value="${jdbc_password}" />
        
      <!-- 配置初始化大小、最小、最大 -->
-     <property name="initialSize" value="5" />
-     <property name="minIdle" value="10" /> 
-     <property name="maxActive" value="20" />
+     <property name="initialSize" value="1" />
+     <property name="minIdle" value="1" /> 
+     <property name="maxActive" value="10" />
   
      <!-- 配置获取连接等待超时的时间 -->
      <property name="maxWait" value="60000" />
