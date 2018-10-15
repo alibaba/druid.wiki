@@ -32,7 +32,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
 * asyncInit是1.1.4中新增加的配置，如果有initialSize数量较多时，打开会加快应用启动时间
 
 # 2. 连接阿里云AnalyticDB参考配置
-使用Druid连接池连接阿里云[AnalyticDB](https://www.alibabacloud.com/zh/product/analytic-db) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)
+使用Druid连接池连接阿里云[AnalyticDB](https://www.alibabacloud.com/zh/product/analytic-db) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn) ，并使用[1.1.12](http://repo.maven.apache.org/maven2/com/alibaba/druid/1.1.12/) 之后的版本
 
 ```xml
   <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close"> 
@@ -62,7 +62,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="testOnReturn" value="false" />
   
      <property name="keepAlive" value="true" />
-     <property name="phyTimeoutMillis" value="1200000" />
+     <property name="phyMaxUseCount" value="10000" />
   
      <!-- 配置监控统计拦截的filters -->
      <property name="filters" value="stat" /> 
@@ -72,7 +72,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
 * validationQuery是show status like '%Service_Status%'
 
 # 3. 连接阿里云Data Lake Analytics参考配置
-使用Druid连接池连接阿里云[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)
+使用Druid连接池连接阿里云[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)，并使用[1.1.12](http://repo.maven.apache.org/maven2/com/alibaba/druid/1.1.12/) 之后的版本
 
 ```xml
   <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close"> 
@@ -102,7 +102,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="testOnReturn" value="false" />
   
      <property name="keepAlive" value="true" />
-     <property name="phyTimeoutMillis" value="1200000" />
+     <property name="phyMaxUseCount" value="10000" />
   
      <!-- 配置监控统计拦截的filters -->
      <property name="filters" value="stat" /> 
