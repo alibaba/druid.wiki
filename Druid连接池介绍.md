@@ -111,7 +111,7 @@ Druid连接池是阿里巴巴开源的数据库连接池项目。Druid连接池�
           <div data-type="p">稳定性</div>
         </td>
         <td rowspan="1" colSpan="1">
-          <div data-type="p">ExceptionSorter</div>
+          <div data-type="p">ExceptionSorter </div>
         </td>
         <td rowspan="1" colSpan="1">
           <div data-type="p">是</div>
@@ -314,7 +314,7 @@ Druid连接池是阿里巴巴开源的数据库连接池项目。Druid连接池�
 稳定性是数据库连接池最关键的特性，他不仅是木桶原理中的短板，而是木桶的底部。由于涉及并发和数据库系统的交互，稳定性需要由内置稳定保障机制和长时间大规模验证来保证。
 
 ## 2.1 内置ExceptionSorter
-Druid连接池内置经过长期反馈验证过的ExceptionSorter。ExceptionSorter的作用是：在数据库服务器重启、网络抖动、连接被服务器关闭等异常情况下，连接发生了不可恢复异常，将连接从连接池中移除，保证连接池在异常发生时情况下正常工作。ExceptionSorter是连接池稳定的关键特性，没有ExceptionSorter的连接池，不能认为是有稳定性保障的连接池。
+Druid连接池内置经过长期反馈验证过的[ExceptionSorter](https://github.com/alibaba/druid/wiki/ExceptionSorter_cn) 。[ExceptionSorter](https://github.com/alibaba/druid/wiki/ExceptionSorter_cn) 的作用是：在数据库服务器重启、网络抖动、连接被服务器关闭等异常情况下，连接发生了不可恢复异常，将连接从连接池中移除，保证连接池在异常发生时情况下正常工作。ExceptionSorter是连接池稳定的关键特性，没有[ExceptionSorter](https://github.com/alibaba/druid/wiki/ExceptionSorter_cn) 的连接池，不能认为是有稳定性保障的连接池。
 
 ## 2.2 阿里大规模验证
 Druid连接池是阿里巴巴内部唯一使用的连接池，在内部数据库相关中间件TDDL/DRDS都内置使用强依赖了Druid连接池，经过阿里内部数千上万的系统大规模验证，经过历年双十一超大规模并发验证。
@@ -326,10 +326,10 @@ Druid连接池自从2001年开源以来，在每年的“开源中国最受欢�
 当连接不够用时，申请链接超时报错，Druid连接池能够报错会告诉你当前RunningSQL有哪些，当前连接池的水平信息。通过错误日志很方便知道系统瓶颈在哪里。
 
 # 3. 为监控而生
-Druid连接池最初就是为监控系统采集jdbc运行信息而生的，它内置了StatFilter功能，能采集非常完备的连接池执行信息Druid连接池内置了能和Spring/Servlet关联监控的实现，使得监控Web应用特别方便Druid连接池内置了一个监控页面，提供了非常完备的监控信息，可以快速诊断系统的瓶颈。
+Druid连接池最初就是为监控系统采集jdbc运行信息而生的，它内置了[StatFilter](https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter) 功能，能采集非常完备的连接池执行信息Druid连接池内置了能和Spring/Servlet关联监控的实现，使得监控Web应用特别方便Druid连接池内置了一个监控页面，提供了非常完备的监控信息，可以快速诊断系统的瓶颈。
 
 ## 3.1 监控信息采集的StatFilter
-Druid连接池的监控信息主要是通过StatFilter采集的，采集的信息非常全面，包括SQL执行、并发、慢查、执行时间区间分布等。具体配置可以看这个 [https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE\_StatFilter](https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter)
+Druid连接池的监控信息主要是通过[StatFilter](https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter) 采集的，采集的信息非常全面，包括SQL执行、并发、慢查、执行时间区间分布等。具体配置可以看这个 [https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE\_StatFilter](https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter)
 
 ## 3.2 监控不影响性能
 Druid增加StatFilter之后，能采集大量统计信息，同时对性能基本没有影响。StatFilter对CPU和内存的消耗都极小，对系统的影响可以忽略不计。监控不影响性能是Druid连接池的重要特性。
@@ -375,7 +375,7 @@ LogFilter可以输出连接申请/释放，事务提交回滚，Statement的Crea
 LogFilter有Log4j、Log4j2、Slf4j、CommsLog等实现，具体配置看这里 [https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE\_LogFilter](https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_LogFilter)
 
 # 5. 防SQL注入
-SQL注入攻击是黑客对数据库进行攻击的常用手段，Druid连接池内置提供防SQL注入功能，在不影响性能的同时防御SQL注入攻击。
+SQL注入攻击是黑客对数据库进行攻击的常用手段，Druid连接池内置了[WallFilter](https://github.com/alibaba/druid/wiki/%E7%AE%80%E4%BB%8B_WallFilter) 提供防SQL注入功能，在不影响性能的同时防御SQL注入攻击。
 ## 5.1 基于语意的防SQL注入
 Druid连接池内置了一个功能完备的SQL Parser，能够完整解析mysql、sql server、oracle、postgresql的语法，通过语意分析能够精确识别SQL注入攻击。
 
