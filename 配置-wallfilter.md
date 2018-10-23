@@ -283,6 +283,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>limitZeroAllow</td><td>false</td><td>是否允许limit 0这样的语句</td>
 </tr>
+<tr>
+<td>selectLimit</td><td>-1</td><td>配置最大返回行数，如果select语句没有指定最大返回行数，会自动修改selct添加返回限制</td>
+</tr>
 </table>
 
 ## 禁用对象检测配置
@@ -323,7 +326,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 </table>
 
-## WallFiler配置说明
+## WallFilter配置说明
 <table>
 <tr>
 <td>配置项</td><td>缺省值</td><td>描述</td>
@@ -332,7 +335,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>logViolation</td><td>false</td><td>对被认为是攻击的SQL进行LOG.error输出</td>
 </tr>
 <tr>
-<td>throwException</td><td>true</td><td>对被认为是攻击的SQL抛出SQLExcepton</td>
+<td>throwException</td><td>true</td><td>对被认为是攻击的SQL抛出SQLException</td>
 </tr>
 <tr>
 <td>config</td><td></td><td></td>

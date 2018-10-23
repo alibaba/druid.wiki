@@ -5,7 +5,7 @@
 
       /* A */ SELECT /* B */ ... /* C */ ... FROM ... /* D */ WHERE /* E */
 
-其中A是头部注释，B是第一个Token之后的注释。A和B不会产生SQL注入的。E是WHERE条件后的注释，最容容易产生SQL注入。
+其中A是头部注释，B是第一个Token之后的注释。A和B不会产生SQL注入的。E是WHERE条件后的注释，最容易产生SQL注入。
 
       /* ... */ SELECT ID, NAME FROM T //允许
       SELECT /* ... */ ID, NAME FROM T //允许

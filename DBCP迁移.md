@@ -8,7 +8,8 @@ DBCP的数据库连接池的实现是：
 
     com.alibaba.druid.pool.DruidDataSource
 
-如果需要使用Druid的其他配置，可以参考https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_DruidDataSource%E5%8F%82%E8%80%83%E9%85%8D%E7%BD%AE
+如果需要使用Druid的其他配置，可以参考
+https://github.com/alibaba/druid/wiki/配置_DruidDataSource参考配置
 
 例子
 
