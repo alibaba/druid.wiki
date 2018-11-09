@@ -102,7 +102,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="testOnReturn" value="false" />
   
      <property name="keepAlive" value="true" />
-     <property name="phyMaxUseCount" value="10000" />
+     <property name="phyMaxUseCount" value="100000" />
   
      <!-- 配置监控统计拦截的filters -->
      <property name="filters" value="stat" /> 
