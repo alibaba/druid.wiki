@@ -68,9 +68,6 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="filters" value="stat" /> 
  </bean>
 ```
-## 2.1 注意事项
-* validationQuery是show status like '%Service_Status%'
-
 # 3. 连接阿里云Data Lake Analytics参考配置
 使用Druid连接池连接阿里云[Data Lake Analytics](https://www.aliyun.com/product/datalakeanalytics) 建议配置[keepAlive=true](https://github.com/alibaba/druid/wiki/KeepAlive_cn)，并使用[1.1.12](http://repo.maven.apache.org/maven2/com/alibaba/druid/1.1.12/) 之后的版本
 
