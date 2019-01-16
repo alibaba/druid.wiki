@@ -56,7 +56,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="minEvictableIdleTimeMillis" value="600000" />
      <property name="maxEvictableIdleTimeMillis" value="900000" />
    
-     <property name="validationQuery" value="show status like '%Service_Status%'" />
+     <property name="validationQuery" value="select 1" />
      <property name="testWhileIdle" value="true" />
      <property name="testOnBorrow" value="false" />
      <property name="testOnReturn" value="false" />
