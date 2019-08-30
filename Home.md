@@ -1,7 +1,10 @@
 English | [中文](https://github.com/alibaba/druid/wiki/%E9%A6%96%E9%A1%B5)
 
 # Download
-* maven central repository http://repo1.maven.org/maven2/com/alibaba/druid/
+* maven central repository 
+```
+http://repo1.maven.org/maven2/com/alibaba/druid/
+```
 
 # Maven
     <dependency>
@@ -10,10 +13,10 @@ English | [中文](https://github.com/alibaba/druid/wiki/%E9%A6%96%E9%A1%B5)
          <version>1.1.16</version>
     </dependency>
 
-# Community
-
 # Gradle
     compile group: 'com.alibaba', name: 'druid', version: '1.1.16'
+
+# Community
 
 # FAQ
 https://github.com/alibaba/druid/wiki/FAQ
