@@ -15,7 +15,7 @@ English | [中文](https://github.com/alibaba/druid/wiki/%E9%A6%96%E9%A1%B5)
     compile group: 'com.alibaba', name: 'druid', version: '1.1.16'
 
 # Community
-![](https://img-blog.csdnimg.cn/20191119095630561.png)
+![](https://img-blog.csdnimg.cn/2019112520292073.png)
 
 # FAQ
 https://github.com/alibaba/druid/wiki/FAQ
