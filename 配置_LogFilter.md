@@ -10,12 +10,19 @@ Druid内置提供了四种LogFilter（Log4jFilter、Log4j2Filter、CommonsLogFil
       druid.filters.commonLogging=com.alibaba.druid.filter.logging.CommonsLogFilter
 
 他们的别名分别是log4j、log4j2、slf4j、commonlogging和commonLogging。其中commonlogging和commonLogging只是大小写不同。
-
+```xml
       <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
           init-method="init" destroy-method="close">
           ... ...
           <property name="filters" value="stat,log4j" />
       </bean>
+```
+
+或JVM启动参数配置，比如说
+```
+-Ddruid.filters=log4j"
+```
+
 
 # 2. loggerName配置
 LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码：
