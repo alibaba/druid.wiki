@@ -1,4 +1,4 @@
-1. 配置web.xml
+# 1. 配置web.xml
 ```xml
   <filter>
     <filter-name>DruidStatViewFilter</filter-name>
