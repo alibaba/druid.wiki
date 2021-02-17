@@ -24,10 +24,10 @@ StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置�
 http://110.76.43.235:9000/druid/index.html <br/>
 http://110.76.43.235:8080/mini-web/druid/index.html <br/>
 
-## 使用StatViewFilter替代StatViewServlet
+## 1.1 使用StatViewFilter替代StatViewServlet
 注意，如果在某些场景使用StatViewServlet无法不生效，在1.2.5版本之后，提供了Filter的配置方式，参见 https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE_StatViewFilter
 
-## 1.1 配置监控页面访问密码
+## 1.2 配置监控页面访问密码
 需要配置Servlet的 `loginUsername` 和 `loginPassword`这两个初始参数。
 
 具体可以参考: [为Druid监控配置访问权限(配置访问监控信息的用户与密码)](http://blog.csdn.net/renfufei/article/details/39553639)
