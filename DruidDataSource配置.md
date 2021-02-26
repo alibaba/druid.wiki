@@ -10,7 +10,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
 
      <property name="maxActive" value="20" />
      <property name="initialSize" value="1" />
-     <property name="maxWait" value="60000" />
+     <property name="maxWait" value="6000" />
      <property name="minIdle" value="1" />
 
      <property name="timeBetweenEvictionRunsMillis" value="60000" />
@@ -47,7 +47,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="maxActive" value="20" />
   
      <!-- 配置获取连接等待超时的时间 -->
-     <property name="maxWait" value="60000" />
+     <property name="maxWait" value="6000" />
   
      <!-- 配置间隔多久才进行一次检测，检测需要关闭的空闲连接，单位是毫秒 -->
      <property name="timeBetweenEvictionRunsMillis" value="2000" />
@@ -84,7 +84,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
      <property name="maxActive" value="10" />
   
      <!-- 配置获取连接等待超时的时间 -->
-     <property name="maxWait" value="60000" />
+     <property name="maxWait" value="6000" />
   
      <!-- 配置间隔多久才进行一次检测，检测需要关闭的空闲连接，单位是毫秒 -->
      <property name="timeBetweenEvictionRunsMillis" value="2000" />
