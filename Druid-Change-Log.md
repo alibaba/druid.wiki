@@ -1,3 +1,7 @@
+#最新版本的Change Log请参考
+
+https://github.com/alibaba/druid/releases
+
 ## 1.0.9
 ### BugFix
 * 修复mysql #注释解析错误；
