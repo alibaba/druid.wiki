@@ -50,7 +50,7 @@ public static class ExportTableAliasVisitor extends PGASTVisitorAdapter {
 
 # 2. 使用Visitor
 ```java
-finnal String dbType = JdbcConstants.ORACLE; // JdbcConstants.MYSQL或者JdbcConstants.POSTGRESQL
+final String dbType = JdbcConstants.ORACLE; // JdbcConstants.MYSQL或者JdbcConstants.POSTGRESQL
 String sql = "select * from mytable a where a.id = 3";
 List<SQLStatement> stmtList = SQLUtils.parseStatements(sql, dbType);
 
