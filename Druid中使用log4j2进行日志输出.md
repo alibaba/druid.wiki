@@ -4,7 +4,7 @@
 <!--Spring-boot中去掉logback的依赖-->
 <dependency>
 	<groupId>org.springframework.boot</groupId>
-	<artifactId>spring-boot-starter-web</artifactId>
+	<artifactId>org.springframework.boot spring-boot-starter</artifactId>
 	<exclusions>
 		<exclusion>
 			<groupId>org.springframework.boot</groupId>
