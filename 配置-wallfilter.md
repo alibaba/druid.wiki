@@ -23,7 +23,7 @@ WallFilter可以结合其他Filter一起使用，例如：
       </bean>
 
 # 指定dbType
-有时候，一些应用框架做了自己的JDBC Proxy Driver，是的DruidDataSource无法正确识别数据库的类型，则需要特别指定，如下：
+有时候，一些应用框架做了自己的JDBC Proxy Driver，使得DruidDataSource无法正确识别数据库的类型，则需要特别指定，如下：
 
       <bean id="wall-filter" class="com.alibaba.druid.wall.WallFilter">
           <property name="dbType" value="mysql" />
