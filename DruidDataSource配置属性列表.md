@@ -23,10 +23,9 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 | timeBetweenEvictionRunsMillis |1分钟（1.0.14）|有两个含义：<br />1) Destroy线程会检测连接的间隔时间，如果连接空闲时间大于等于minEvictableIdleTimeMillis则关闭物理连接。<br />2) testWhileIdle的判断依据，详细看testWhileIdle属性的说明|
 | numTestsPerEvictionRun |30分钟（1.0.14）|不再使用，一个DruidDataSource只支持一个EvictionRun|
 | minEvictableIdleTimeMillis ||连接保持空闲而不被驱逐的最小时间|
-| connectionInitSqls ||物理连接初始化的时候执行的sql|
+| connectionInitSqls ||物理连接初始化的时候执行的sql，比如连接MySQL数据库使用低版本驱动的情况下，想使用utf8mb4,则可以配置sql为： set NAMES 'utf8mb4' |
 | exceptionSorter |根据dbType自动识别|当数据库抛出一些不可恢复的异常时，抛弃连接|
 | filters ||属性类型是字符串，通过别名的方式配置扩展插件，常用的插件有：<br />监控统计用的filter:stat<br />日志用的filter:log4j<br />防御sql注入的filter:wall|
 |proxyFilters||类型是List<com.alibaba.druid.filter.Filter>，如果同时配置了filters和proxyFilters，是组合关系，并非替换关系|
 
-# 如果表格无法完全展示，请查看图片：
-![](http://p7fcrq2e4.bkt.clouddn.com/20180510-110232L.jpg)
+
