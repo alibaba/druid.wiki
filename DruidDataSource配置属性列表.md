@@ -8,18 +8,21 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 |配置项名称|缺省值|说明|java set方法定义  |
 | --- | --- | --- | --- |
 | connectProperties | {} |map方式放入自定义的key和value，在Filter等地方可以获取该信息进行相应逻辑控制 | public void com.alibaba.druid.pool.DruidDataSource.setConnectProperties(java.util.Properties) |
+| connectionProperties | null |字符串方式放入自定义的key和value，键值对用分号隔开，比如“a=b;c=d”，传入空白字符串表示清空属性，实际拆分字符串后赋值给connectProperties，在Filter等地方可以获取该信息进行相应逻辑控制 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setConnectionProperties(java.lang.String) |
 | connectTimeout | 0 | 新增的控制创建连接时的socket连接最大等待超时，单位是毫秒，默认0表示永远等待，工作原理是在创建连接时将该值设置到对应数据库驱动的属性信息中由其JDBC驱动进行控制 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setConnectTimeout(int) |
 | connectionInitSqls | [] |数组方式定义物理连接初始化的时候执行的1到多条sql语句，比如连接MySQL数据库使用低版本驱动的情况下，想使用utf8mb4,则可以配置sql为： set NAMES 'utf8mb4' | public void com.alibaba.druid.pool.DruidAbstractDataSource.setConnectionInitSqls(java.util.Collection) |
 | createScheduler | null |可以使用定时线程池方式异步创建连接，比起默认的单线程创建连接方式，经实际验证这种更可靠 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setCreateScheduler(java.util.concurrent.ScheduledExecutorService) |
+| dbType | null |对于不是Druid自动适配支持的db类型，可以强制指定db类型，字符串值来自com.alibaba.druid.DbType的枚举名 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setDbType(java.lang.String)|
 | destroyScheduler | null |可以使用定时线程池方式异步创建连接，比起默认的单线程创建连接方式，经实际验证这种更可靠 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setDestroyScheduler(java.util.concurrent.ScheduledExecutorService) |
 | driverClassName | 根据url自动识别 |这一项可配可不配，如果不配置druid会根据url自动识别dbType，然后选择相应的driverClassName|com.alibaba.druid.pool.DruidAbstractDataSource.setDriverClassName(String)|
 | exceptionSorter | null |当数据库抛出一些不可恢复的异常时，抛弃连接 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setExceptionSorter(com.alibaba.druid.pool.ExceptionSorter) |
 | failFast | false |null | public void com.alibaba.druid.pool.DruidAbstractDataSource.setFailFast(boolean) |
-| filters ||属性类型是字符串，通过别名的方式配置扩展插件，插件别名列表请参考druid jar包中的 /META-INF/druid-filter.properties,常用的插件有：<br />监控统计用的filter:stat<br />日志用的filter:log4j<br />防御sql注入的filter:wall<br />防御sql注入的filter:wall|com.alibaba.druid.pool.DruidAbstractDataSource.setFilters(String)|
+| filters |   |属性类型是逗号隔开的字符串，通过别名的方式配置扩展插件，插件别名列表请参考druid jar包中的 /META-INF/druid-filter.properties,常用的插件有：<br />监控统计用的filter:stat<br />日志用的filter:log4j<br />防御sql注入的filter:wall<br />防御sql注入的filter:wall|com.alibaba.druid.pool.DruidAbstractDataSource.setFilters(String)|
 | initialSize | 0 |初始化数据源时建立物理连接的个数。初始化发生在显示调用init方法，或者第一次getConnection时 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setInitialSize(int) |
 | keepAlive | false |连接池中的minIdle数量以内的连接，空闲时间超过minEvictableIdleTimeMillis，则会执行keepAlive操作。 | public void com.alibaba.druid.pool.DruidDataSource.setKeepAlive(boolean) |
 | keepAliveBetweenTimeMillis | 120000 |null | public void com.alibaba.druid.pool.DruidAbstractDataSource.setKeepAliveBetweenTimeMillis(long) |
 | logAbandoned | false |在开启removeAbandoned为true的情况，可以开启该设置，druid在销毁未及时关闭的连接时，则会输出日志信息，便于定位连接泄露问题 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setLogAbandoned(boolean) |
+| loginTimeout |   |单位是秒，底层调用DriverManager全局静态方法 | java.sql.DriverManager.setLoginTimeout(int) |
 | maxActive | 8 |连接池最大活跃连接数量，当连接数量达到该值时，再获取新连接时，将处于等待状态，直到有连接被释放，才能借用成功 | public void com.alibaba.druid.pool.DruidDataSource.setMaxActive(int) |
 | maxEvictableIdleTimeMillis | 25200000 |null | public void com.alibaba.druid.pool.DruidAbstractDataSource.setMaxEvictableIdleTimeMillis(long) |
 | maxIdle | 8 |已经彻底废弃，配置了也没效果，以maxActive为准 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setMaxIdle(int) |
@@ -34,7 +37,7 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 | passwordCallback | null |可以自定义实现定制的PasswordCallback，然后实现定制的密码解密效果 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setPasswordCallback(javax.security.auth.callback.PasswordCallback) |
 | phyTimeoutMillis | -1 |强制回收物理连接的最大超时时长，大于0的情况下才生效，当物理创建之后存活的时长超过该值时，该连接会强制销毁，便于重新创建新连接，建议可以配置成7小时的毫秒值，比如25200000，这样可以规避MySQL的8小时连接断开问题 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setPhyTimeoutMillis(long) |
 | poolPreparedStatements | false |是否缓存preparedStatement，也就是PSCache。PSCache对支持游标的数据库性能提升巨大，比如说oracle。在mysql下建议关闭。 | public void com.alibaba.druid.pool.DruidDataSource.setPoolPreparedStatements(boolean) |
-| proxyFilters ||类型是List<com.alibaba.druid.filter.Filter>，如果同时配置了filters和proxyFilters，是组合关系，并非替换关系|com.alibaba.druid.pool.DruidAbstractDataSource.setProxyFilters(List<Filter>)|
+| proxyFilters |  |类型是List<com.alibaba.druid.filter.Filter>，如果同时配置了filters和proxyFilters，是组合关系，并非替换关系|com.alibaba.druid.pool.DruidAbstractDataSource.setProxyFilters(List<Filter>)|
 | queryTimeout | 0 |控制查询结果的最大超时，单位是秒，大于0才生效，最终底层调用是java.sql.Statement.setQueryTimeout(int) | public void com.alibaba.druid.pool.DruidAbstractDataSource.setQueryTimeout(int) |
 | removeAbandoned | false |是否回收泄露的连接,默认不开启，建议只在测试环境设置未开启，利用测试环境发现业务代码中未正常关闭连接的情况 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setRemoveAbandoned(boolean) |
 | removeAbandonedTimeoutMillis | 300000 |开启回收泄露连接的最大超时，默认300秒表示连接被借出超过5分钟后，且removeAbandoned开启的情况下，强制关闭该泄露连接 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setRemoveAbandonedTimeoutMillis(long) |
@@ -94,6 +97,11 @@ spring bean声明：
               <value>set NAMES 'utf8mb4'</value>
           </list>
       </property>
+    <property name="connectProperties">
+      <props>
+      <prop key="MySQLIndexMergeOff">true</prop>
+      </props>
+    </property>
     <!-- 配置监控统计拦截的filters -->
     <property name="filters" value="stat,slf4j" />
     <!-- 配置监控统计filters -->
