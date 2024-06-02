@@ -19,7 +19,7 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 | failFast | false |null | public void com.alibaba.druid.pool.DruidAbstractDataSource.setFailFast(boolean) |
 | filters |   |属性类型是逗号隔开的字符串，通过别名的方式配置扩展插件，插件别名列表请参考druid jar包中的 /META-INF/druid-filter.properties,常用的插件有：<br />监控统计用的filter:stat<br />日志用的filter:log4j<br />防御sql注入的filter:wall<br />防御sql注入的filter:wall|com.alibaba.druid.pool.DruidAbstractDataSource.setFilters(String)|
 | initialSize | 0 |初始化数据源时建立物理连接的个数。初始化发生在显示调用init方法，或者第一次getConnection时 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setInitialSize(int) |
-| keepAlive | false |连接池中的minIdle数量以内的连接，空闲时间超过minEvictableIdleTimeMillis，则会执行keepAlive操作。 | public void com.alibaba.druid.pool.DruidDataSource.setKeepAlive(boolean) |
+| keepAlive | false |连接池中的minIdle数量以内的连接，空闲时间超过minEvictableIdleTimeMillis，则会执行keepAlive操作。实际项目中建议配置成true | public void com.alibaba.druid.pool.DruidDataSource.setKeepAlive(boolean) |
 | keepAliveBetweenTimeMillis | 120000 |null | public void com.alibaba.druid.pool.DruidAbstractDataSource.setKeepAliveBetweenTimeMillis(long) |
 | logAbandoned | false |在开启removeAbandoned为true的情况，可以开启该设置，druid在销毁未及时关闭的连接时，则会输出日志信息，便于定位连接泄露问题 | public void com.alibaba.druid.pool.DruidAbstractDataSource.setLogAbandoned(boolean) |
 | loginTimeout |   |单位是秒，底层调用DriverManager全局静态方法 | java.sql.DriverManager.setLoginTimeout(int) |
